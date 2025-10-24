@@ -25,6 +25,8 @@ namespace CristalApp
             ReportDocument imprime;
             imprime = reporte.CrearReporte();
 
+            crystalReportViewer1.ReportSource = imprime;
+            crystalReportViewer1.RefreshReport();
         }
     }
 }

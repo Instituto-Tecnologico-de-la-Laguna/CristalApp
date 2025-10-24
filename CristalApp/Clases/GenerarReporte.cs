@@ -23,12 +23,12 @@ namespace CristalApp.Clases
 
                     NpgsqlDataAdapter dataAdapter = new NpgsqlDataAdapter(Query, connection);
 
-                    DataSet ds = new DataSet();
+                    DataSetApp ds= new DataSetApp();
                     dataAdapter.Fill(ds, "Clientes");
 
                     ReportDocument reporte = new ReportDocument();
 
-                    reporte.Load(@"C: \Users\Jose Luis\source\repos\CristalApp\CristalApp\PrimerInforme.rpt");
+                    reporte.Load(@"C:\Users\Jose Luis\source\repos\CristalApp\CristalApp\PrimerInforme.rpt");
                     reporte.SetDataSource(ds.Tables["Clientes"]);
                     return reporte;
                 }
